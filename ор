@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vovag — Telegram Stars и NFT</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #10131b;
+      color: #f5f7ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    main { max-width: 800px; margin: 50px auto; }
+    h1 { font-size: clamp(42px, 8vw, 72px); }
+    p { color: #b8bfd0; line-height: 1.6; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 32px 0;
+    }
+    .card {
+      padding: 20px;
+      background: #191e2a;
+      border: 1px solid #303748;
+      border-radius: 16px;
+    }
+    .button {
+      display: inline-block;
+      margin: 8px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      background: #8173ff;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    @media (max-width: 600px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p>Telegram · цифровые товары</p>
+    <h1>Telegram Stars<br>и NFT</h1>
+    <p>Продаю Telegram-звёзды. NFT доступны в аренду или навсегда. Напиши, чтобы узнать условия и наличие.</p>
+    <a class="button" href="https://t.me/vovag123987">Написать в Telegram</a>
+    <a class="button" href="https://www.tiktok.com/@vovag123987">Мой TikTok</a>
+    <section class="cards">
+      <div class="card">
+        <h2>⭐ Telegram Stars</h2>
+        <p>Продажа Telegram-звёзд. Условия — в Telegram.</p>
+      </div>
+      <div class="card">
+        <h2>💎 NFT в аренду</h2>
+        <p>Срок и стоимость аренды обсудим в сообщениях.</p>
+      </div>
+      <div class="card">
+        <h2>♾️ NFT навсегда</h2>
+        <p>Напиши, чтобы узнать, что доступно для покупки.</p>
+      </div>
+    </section>
+    <p>Связь: @vovag123987</p>
+  </main>
+</body>
+</html>
